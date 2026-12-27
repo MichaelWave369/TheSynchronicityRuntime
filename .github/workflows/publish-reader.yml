@@ -1,0 +1,53 @@
+name: Publish Synchronicity Runtime reader
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout locked release
+        uses: actions/checkout@v6
+      - name: Verify reader and archive integrity
+        shell: bash
+        run: |
+          test -s docs/index.html
+          test -d docs/assets
+          test -f docs/.nojekyll
+          sha256sum -c release/SHA256SUMS
+          for file in public/edition/*; do
+            cmp "$file" "docs/edition/$(basename "$file")"
+          done
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path('docs/index.html').read_text()
+          paths = re.findall(r'(?:src|href)="\./(assets/[^"]+)"', html)
+          assert paths, 'Missing reader bundles'
+          for path in paths:
+              assert (Path('docs') / path).is_file(), path
+          PY
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload verified static reader
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
