@@ -1,0 +1,21 @@
+{
+  "name": "the-synchronicity-runtime",
+  "version": "1.0.0",
+  "description": "Official digital reader for The Synchronicity Runtime by Michael W. Hughes",
+  "scripts": {
+    "test": "node --test scripts/reader.test.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "vite": "7.2.7"
+  },
+  "private": true
+}

@@ -1,0 +1,43 @@
+The Synchronicity Runtime — v1.0 Release Manifest
+Author: Michael W. Hughes
+Subtitle: Where Wonder Meets Discernment
+Version: v1.0 Release Lock
+Generated: 2026-06-23
+
+Release contents:
+1. The_Synchronicity_Runtime_v1_0_Source.docx
+   - Editable source archive
+   - Visible manuscript text locked from v0.9.4
+   - Metadata updated for v1.0
+
+2. The_Synchronicity_Runtime_v1_0_Reader_Tagged.pdf
+   - Reader PDF with front and back cover art included
+   - Tagged: yes
+   - Trim size: 6 x 9 in / 432 x 648 pt
+   - Pages: 115
+
+3. The_Synchronicity_Runtime_v1_0_Print_Interior_Tagged.pdf
+   - Cover-free print interior PDF
+   - Tagged: yes
+   - Trim size: 6 x 9 in / 432 x 648 pt
+   - Pages: 113
+
+
+4. The_Synchronicity_Runtime_v1_0_Front_Cover_Art.png
+   - Front cover art component used in the reader PDF
+
+5. The_Synchronicity_Runtime_v1_0_Back_Cover_Art.png
+   - Back cover art component used in the reader PDF
+
+Production notes:
+- Manuscript content is locked for v1.0.
+- Front/back cover art remains in the reader PDF.
+- Print upload workflows usually require the cover as a separate full-wrap cover file; use the print-interior PDF as the interior base.
+- ISBN remains a placeholder in the copyright page until assigned.
+- Tagged PDF status and metadata were checked with pdfinfo; no full external PDF/UA validator was run.
+
+Core metadata:
+Title: The Synchronicity Runtime: Where Wonder Meets Discernment
+Author: Michael W. Hughes
+Subject: A grounded field guide for navigating meaningful coincidence with wonder, discernment, and receipts.
+Keywords: synchronicity, discernment, wonder, meaning, journaling, Jung, AI transparency, claim-safe language, spiritual reflection, Michael W. Hughes
